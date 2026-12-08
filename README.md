@@ -9,13 +9,15 @@ Chaque version est dans l’onglet [Releases](https://github.com/Freezaaaa/slim-
 
 ## Télécharger
 
+Depuis la 6.0.0, toutes les plateformes ont le même numéro de version.
+
 | Appareil | Version actuelle | Fichier à prendre |
 | --- | --- | --- |
-| **TV Android / boîtier / téléphone Android** | 4.9.14 | [SlimIPTV-4.9.14.apk](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/android-v4.9.14/SlimIPTV-4.9.14.apk) |
-| **PC Windows** (installé, conseillé) | 5.0.6 | [Slim-IPTV-Setup-5.0.6-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v5.0.6/Slim-IPTV-Setup-5.0.6-desktop.1.exe) |
-| **PC Windows** (portable, sans installation) | 5.0.6 | [Slim-IPTV-Portable-5.0.6-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v5.0.6/Slim-IPTV-Portable-5.0.6-desktop.1.exe) |
-| **Mac avec puce Apple** (M1, M2, M3, M4…) | 5.0.5 | [Slim-IPTV-Mac-5.0.5-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v5.0.5/Slim-IPTV-Mac-5.0.5-macos.1-arm64.dmg) |
-| **Mac Intel** | 5.0.5 | [Slim-IPTV-Mac-5.0.5-macos.1-x64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v5.0.5/Slim-IPTV-Mac-5.0.5-macos.1-x64.dmg) |
+| **TV Android / boîtier / téléphone Android** | 6.0.0 | [SlimIPTV-6.0.0.apk](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/android-v6.0.0/SlimIPTV-6.0.0.apk) |
+| **PC Windows** (installé, conseillé) | 6.0.0 | [Slim-IPTV-Setup-6.0.0-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.0/Slim-IPTV-Setup-6.0.0-desktop.1.exe) |
+| **PC Windows** (portable, sans installation) | 6.0.0 | [Slim-IPTV-Portable-6.0.0-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.0/Slim-IPTV-Portable-6.0.0-desktop.1.exe) |
+| **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.0.0 | [Slim-IPTV-Mac-6.0.0-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.0/Slim-IPTV-Mac-6.0.0-macos.1-arm64.dmg) |
+| **Mac Intel** | 6.0.0 | [Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.0/Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg) |
 
 Ce tableau est mis à jour à la main. En cas de doute, la version la plus récente de chaque
 appareil est celle qui porte le plus grand numéro dans [Releases](https://github.com/Freezaaaa/slim-iptv-releases/releases) :
@@ -102,9 +104,9 @@ La clé publique qui sert à vérifier est dans [`cle-publique-mises-a-jour.pem`
 Chaque version contient `SHA256SUMS.txt`, la liste des empreintes de ses fichiers.
 Calcule l’empreinte du fichier téléchargé et compare-la à la ligne correspondante :
 
-- **Windows** (PowerShell) : `Get-FileHash .\Slim-IPTV-Setup-5.0.6-desktop.1.exe -Algorithm SHA256`
-- **Mac** (Terminal) : `shasum -a 256 Slim-IPTV-Mac-5.0.5-macos.1-arm64.dmg`
-- **Linux** : `sha256sum SlimIPTV-4.9.14.apk`
+- **Windows** (PowerShell) : `Get-FileHash .\Slim-IPTV-Setup-6.0.0-desktop.1.exe -Algorithm SHA256`
+- **Mac** (Terminal) : `shasum -a 256 Slim-IPTV-Mac-6.0.0-macos.1-arm64.dmg`
+- **Linux** : `sha256sum SlimIPTV-6.0.0.apk`
 
 Les majuscules et minuscules ne comptent pas. Si les empreintes sont différentes, ne lance pas le fichier.
 
@@ -134,8 +136,9 @@ La réponse doit être `Verified OK`.
 - Le compte Slim IPTV (facultatif) sert à retrouver tes playlists et réglages sur tous tes appareils.
   Ces données sont **chiffrées sur ton appareil** avant d’être envoyées : le serveur ne voit ni
   les adresses de playlist, ni les identifiants ou mots de passe IPTV, ni ce que tu regardes.
-- « Signaler un problème » prépare un e-mail sans mot de passe, sans identifiant et sans adresse de playlist.
-  Rien n’est envoyé sans que tu appuies toi-même sur Envoyer.
+- « Signaler un problème » envoie ton message et quelques détails techniques (appareil, version, derniers
+  événements), sans mot de passe, sans identifiant et sans adresse de playlist. Rien n’est envoyé sans que
+  tu appuies toi-même sur Envoyer.
 
 ## Un problème ?
 
@@ -144,6 +147,12 @@ Dans l’appli : **Réglages › À propos › Signaler un problème**. Sinon, �
 
 ## Nouveautés récentes
 
+- **6.0.0 sur PC, Mac et TV** (8 décembre 2026) : même numéro de version partout. Playlist M3U plus
+  stable (elle ne retombe plus à 0 chaîne quand on passe d’un appareil à l’autre, s’ouvre tout de suite,
+  très grosses listes acceptées) ; « Signaler un problème » devient un formulaire envoyé directement
+  depuis l’appli (sur la TV, le téléphone peut servir de clavier) ; réglages épurés ; un épisode oublié
+  avant celui qu’on vient de finir est marqué vu automatiquement ; sur l’Accueil, Retour remonte
+  directement sur la grande affiche.
 - **PC 5.0.6, Mac 5.0.5, TV 4.9.14** (7 décembre 2026) : retour à la version précédente sur PC et Mac,
   synchronisation instantanée entre appareils, bouton « Signaler un problème ».
 - **PC 5.0.5, Mac 5.0.4, TV 4.9.13** (7 décembre 2026) : l’écran ne se met plus en veille pendant
