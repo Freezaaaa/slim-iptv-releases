@@ -9,14 +9,14 @@ Chaque version est dans l’onglet [Releases](https://github.com/Freezaaaa/slim-
 
 ## Télécharger
 
-Depuis la 6.0.0, toutes les plateformes ont le même numéro de version. La 6.0.3 arrive plus tard sur PC et sur Mac.
+Depuis la 6.0.0, toutes les plateformes ont le même numéro de version. La 6.0.5 arrive plus tard sur PC.
 
 | Appareil | Version actuelle | Fichier à prendre |
 | --- | --- | --- |
-| **TV Android / boîtier / téléphone Android** | 6.0.3 | [SlimIPTV-6.0.3.apk](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/android-v6.0.3/SlimIPTV-6.0.3.apk) |
+| **TV Android / boîtier / téléphone Android** | 6.0.5 | [SlimIPTV-6.0.5.apk](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/android-v6.0.5/SlimIPTV-6.0.5.apk) |
 | **PC Windows** (installé, conseillé) | 6.0.1 | [Slim-IPTV-Setup-6.0.1-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.1/Slim-IPTV-Setup-6.0.1-desktop.1.exe) |
 | **PC Windows** (portable, sans installation) | 6.0.1 | [Slim-IPTV-Portable-6.0.1-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.1/Slim-IPTV-Portable-6.0.1-desktop.1.exe) |
-| **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.0.2 | [Slim-IPTV-Mac-6.0.2-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.2/Slim-IPTV-Mac-6.0.2-macos.1-arm64.dmg) |
+| **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.0.5 | [Slim-IPTV-Mac-6.0.5-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.5/Slim-IPTV-Mac-6.0.5-macos.1-arm64.dmg) |
 | **Mac Intel** | 6.0.0 | [Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.0/Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg) |
 
 Ce tableau est mis à jour à la main. En cas de doute, la version la plus récente de chaque
@@ -105,8 +105,8 @@ Chaque version contient `SHA256SUMS.txt`, la liste des empreintes de ses fichier
 Calcule l’empreinte du fichier téléchargé et compare-la à la ligne correspondante :
 
 - **Windows** (PowerShell) : `Get-FileHash .\Slim-IPTV-Setup-6.0.1-desktop.1.exe -Algorithm SHA256`
-- **Mac** (Terminal) : `shasum -a 256 Slim-IPTV-Mac-6.0.2-macos.1-arm64.dmg`
-- **Linux** : `sha256sum SlimIPTV-6.0.3.apk`
+- **Mac** (Terminal) : `shasum -a 256 Slim-IPTV-Mac-6.0.5-macos.1-arm64.dmg`
+- **Linux** : `sha256sum SlimIPTV-6.0.5.apk`
 
 Les majuscules et minuscules ne comptent pas. Si les empreintes sont différentes, ne lance pas le fichier.
 
@@ -139,6 +139,8 @@ La réponse doit être `Verified OK`.
 - « Signaler un problème » envoie ton message et quelques détails techniques (appareil, version, derniers
   événements), sans mot de passe, sans identifiant et sans adresse de playlist. Rien n’est envoyé sans que
   tu appuies toi-même sur Envoyer.
+- À l’ouverture, l’appli demande au serveur s’il y a un message de l’équipe. Sans compte connecté, cette
+  demande ne dit rien sur toi. Ces messages ne sont pas chiffrés comme tes playlists.
 
 ## Un problème ?
 
@@ -147,8 +149,10 @@ Dans l’appli : **Réglages › À propos › Signaler un problème**. Sinon, �
 
 ## Nouveautés récentes
 
-- **6.0.3 sur TV** (24 décembre 2026) : au lancement, une réponse vide, coupée ou refusée du fournisseur n'affiche
-  plus « 0 film, 0 série ». La liste gardée reste à l'écran et l'appli redemande toute seule.
+- **6.0.5 sur TV et Mac à puce Apple** (24 décembre 2026) : messages de l’équipe Slim IPTV, affichés une fois à
+  l’ouverture et jamais pendant une vidéo. Au lancement, une réponse vide, coupée ou refusée du fournisseur
+  n’affiche plus « 0 film, 0 série » : la liste gardée reste à l’écran et l’appli redemande toute seule.
+  Sur TV, « Tout supprimer » efface aussi les fichiers téléchargés.
 - **6.0.2 sur TV et Mac à puce Apple** (24 décembre 2026) : nouvel écran de chargement avec le nombre de chaînes, de films et de
   séries ; catégories aux noms clairs, regroupées ; un film en plusieurs langues n’apparaît qu’une fois ;
   l’accueil n’est plus vide au lancement ; sur TV, Retour pendant une chaîne revient au menu.
