@@ -1,6 +1,6 @@
-# Slim IPTV : versions à télécharger
+# Slimvio : versions à télécharger
 
-Slim IPTV est un lecteur IPTV simple pour la TV (Android TV), le PC (Windows) et le Mac.
+Slimvio (anciennement Slim IPTV) est un lecteur IPTV simple pour la TV (Android TV), le PC (Windows) et le Mac.
 **Aucune chaîne n’est incluse** : tu ajoutes ta propre playlist (compte Xtream ou lien M3U)
 fournie par ton fournisseur.
 
@@ -9,14 +9,15 @@ Chaque version est dans l’onglet [Releases](https://github.com/Freezaaaa/slim-
 
 ## Télécharger
 
-Depuis la 6.0.0, toutes les plateformes ont le même numéro de version. La 6.0.5 arrive plus tard sur PC.
+Depuis la 6.0.0, toutes les plateformes ont le même numéro de version. La 6.5.0 arrive plus tard sur PC.
+L’appli a changé de nom avec la 6.5.0 ; les fichiers gardent l’ancien, pour que les mises à jour continuent de marcher.
 
 | Appareil | Version actuelle | Fichier à prendre |
 | --- | --- | --- |
-| **TV Android / boîtier / téléphone Android** | 6.0.5 | [SlimIPTV-6.0.5.apk](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/android-v6.0.5/SlimIPTV-6.0.5.apk) |
+| **TV Android / boîtier / téléphone Android** | 6.5.0 | [SlimIPTV-6.5.0.apk](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/android-v6.5.0/SlimIPTV-6.5.0.apk) |
 | **PC Windows** (installé, conseillé) | 6.0.1 | [Slim-IPTV-Setup-6.0.1-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.1/Slim-IPTV-Setup-6.0.1-desktop.1.exe) |
 | **PC Windows** (portable, sans installation) | 6.0.1 | [Slim-IPTV-Portable-6.0.1-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.1/Slim-IPTV-Portable-6.0.1-desktop.1.exe) |
-| **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.0.5 | [Slim-IPTV-Mac-6.0.5-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.5/Slim-IPTV-Mac-6.0.5-macos.1-arm64.dmg) |
+| **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.5.0 | [Slim-IPTV-Mac-6.5.0-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.5.0/Slim-IPTV-Mac-6.5.0-macos.1-arm64.dmg) |
 | **Mac Intel** | 6.0.0 | [Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.0/Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg) |
 
 Ce tableau est mis à jour à la main. En cas de doute, la version la plus récente de chaque
@@ -36,7 +37,7 @@ Il faut Android 8.0 ou plus récent (par exemple Mi TV Stick, Chromecast avec Go
 2. Ouvre le lien de l’APK ci-dessus avec cette appli.
 3. Android demande d’autoriser l’installation depuis cette appli (« sources inconnues ») :
    accepte pour cette appli seulement.
-4. Lance **Slim IPTV**, puis ajoute ta playlist sur l’écran d’accueil.
+4. Lance **Slimvio**, puis ajoute ta playlist sur l’écran d’accueil.
 
 L’APK n’est pas sur le Play Store : c’est normal qu’Android pose la question.
 
@@ -58,17 +59,17 @@ Tu peux vérifier le fichier avant (voir plus bas).
 
 Il faut macOS 13 (Ventura) ou plus récent.
 
-1. Ouvre le fichier `.dmg` et glisse **Slim IPTV** dans **Applications**.
+1. Ouvre le fichier `.dmg` et glisse **Slimvio** (ou **Slim IPTV Desktop**, selon ton Mac) dans **Applications**.
 2. L’appli n’est pas notarisée par Apple, donc le Mac la bloque à la première ouverture :
-   - **macOS 13 ou 14** : dans Applications, clic droit sur Slim IPTV › **Ouvrir**, puis **Ouvrir** encore.
+   - **macOS 13 ou 14** : dans Applications, clic droit sur l’appli › **Ouvrir**, puis **Ouvrir** encore.
    - **macOS 15 ou plus récent** : essaie de l’ouvrir une fois, puis va dans **Réglages Système ›
-     Confidentialité et sécurité**, descends jusqu’au message sur Slim IPTV et clique **Ouvrir quand même**.
+     Confidentialité et sécurité**, descends jusqu’au message sur l’appli et clique **Ouvrir quand même**.
 3. Les fois suivantes, elle s’ouvre normalement.
 
 ## Mettre à jour
 
-Sur toutes les versions installées (TV, PC Setup, Mac) : **Réglages › À propos ›
-Rechercher une mise à jour › Vérifier**. L’appli télécharge la nouvelle version depuis
+Sur toutes les versions installées (TV, PC Setup, Mac) : **Réglages › Mise à jour ›
+Rechercher une mise à jour › Vérifier** (avant la 6.5.0 : dans Réglages › À propos). L’appli télécharge la nouvelle version depuis
 ce dépôt, la vérifie, puis s’installe.
 
 Tes playlists, réglages, favoris et téléchargements sont gardés.
@@ -82,8 +83,8 @@ Tes playlists, réglages, favoris et téléchargements sont gardés.
 
 ## Revenir à la version précédente
 
-Si une nouvelle version pose problème : **Réglages › À propos › Revenir à la version
-précédente**. Tes données sont gardées. Pour remettre la nouvelle version ensuite,
+Si une nouvelle version pose problème : **Réglages › Mise à jour › Revenir à la version
+précédente** (avant la 6.5.0 : dans Réglages › À propos). Tes données sont gardées. Pour remettre la nouvelle version ensuite,
 utilise simplement « Rechercher une mise à jour ».
 
 Disponible sur la TV depuis la 4.9.11, sur le PC depuis la 5.0.6 et sur le Mac depuis la 5.0.5.
@@ -105,8 +106,8 @@ Chaque version contient `SHA256SUMS.txt`, la liste des empreintes de ses fichier
 Calcule l’empreinte du fichier téléchargé et compare-la à la ligne correspondante :
 
 - **Windows** (PowerShell) : `Get-FileHash .\Slim-IPTV-Setup-6.0.1-desktop.1.exe -Algorithm SHA256`
-- **Mac** (Terminal) : `shasum -a 256 Slim-IPTV-Mac-6.0.5-macos.1-arm64.dmg`
-- **Linux** : `sha256sum SlimIPTV-6.0.5.apk`
+- **Mac** (Terminal) : `shasum -a 256 Slim-IPTV-Mac-6.5.0-macos.1-arm64.dmg`
+- **Linux** : `sha256sum SlimIPTV-6.5.0.apk`
 
 Les majuscules et minuscules ne comptent pas. Si les empreintes sont différentes, ne lance pas le fichier.
 
@@ -132,8 +133,8 @@ La réponse doit être `Verified OK`.
 
 ## Tes données
 
-- Slim IPTV ne contient ni chaîne, ni film, ni série. Il lit seulement ce que ta playlist donne.
-- Le compte Slim IPTV (facultatif) sert à retrouver tes playlists et réglages sur tous tes appareils.
+- Slimvio ne contient ni chaîne, ni film, ni série. Il lit seulement ce que ta playlist donne.
+- Le compte Slim (facultatif) sert à retrouver tes playlists et réglages sur tous tes appareils.
   Ces données sont **chiffrées sur ton appareil** avant d’être envoyées : le serveur ne voit ni
   les adresses de playlist, ni les identifiants ou mots de passe IPTV, ni ce que tu regardes.
 - « Signaler un problème » envoie ton message et quelques détails techniques (appareil, version, derniers
@@ -144,11 +145,14 @@ La réponse doit être `Verified OK`.
 
 ## Un problème ?
 
-Dans l’appli : **Réglages › À propos › Signaler un problème**. Sinon, écris à
-**slimiptvv@gmail.com** en indiquant l’appareil, la version (Réglages › À propos) et ce qui s’est passé.
+Dans l’appli : **Réglages › Aide et mentions › Signaler un problème** (avant la 6.5.0 : dans Réglages › À propos). Sinon, écris à
+**slimiptvv@gmail.com** en indiquant l’appareil, la version (Réglages › Mise à jour) et ce qui s’est passé.
 
 ## Nouveautés récentes
 
+- **6.5.0 sur TV et Mac à puce Apple** (25 décembre 2026) : l’appli s’appelle maintenant **Slimvio**, rien à réinstaller, comptes,
+  playlists et réglages sont gardés. Films, Séries, Animés et Accueil ont une grande affiche plein écran, avec six titres par
+  jour, et un titre n’apparaît qu’une fois par page. Les réglages sont réorganisés, avec une colonne à gauche.
 - **6.0.5 sur TV et Mac à puce Apple** (24 décembre 2026) : messages de l’équipe Slim IPTV, affichés une fois à
   l’ouverture et jamais pendant une vidéo. Au lancement, une réponse vide, coupée ou refusée du fournisseur
   n’affiche plus « 0 film, 0 série » : la liste gardée reste à l’écran et l’appli redemande toute seule.
