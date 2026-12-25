@@ -13,7 +13,7 @@ Depuis la 6.0.0, toutes les plateformes ont le même numéro de version.
 
 | Appareil | Version actuelle | Fichier à prendre |
 | --- | --- | --- |
-| **TV Android / boîtier / téléphone Android** | 6.0.1 | [SlimIPTV-6.0.1.apk](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/android-v6.0.1/SlimIPTV-6.0.1.apk) |
+| **TV Android / boîtier / téléphone Android** | 6.0.2 | [SlimIPTV-6.0.2.apk](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/android-v6.0.2/SlimIPTV-6.0.2.apk) |
 | **PC Windows** (installé, conseillé) | 6.0.1 | [Slim-IPTV-Setup-6.0.1-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.1/Slim-IPTV-Setup-6.0.1-desktop.1.exe) |
 | **PC Windows** (portable, sans installation) | 6.0.1 | [Slim-IPTV-Portable-6.0.1-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.1/Slim-IPTV-Portable-6.0.1-desktop.1.exe) |
 | **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.0.0 | [Slim-IPTV-Mac-6.0.0-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.0/Slim-IPTV-Mac-6.0.0-macos.1-arm64.dmg) |
@@ -106,7 +106,7 @@ Calcule l’empreinte du fichier téléchargé et compare-la à la ligne corresp
 
 - **Windows** (PowerShell) : `Get-FileHash .\Slim-IPTV-Setup-6.0.1-desktop.1.exe -Algorithm SHA256`
 - **Mac** (Terminal) : `shasum -a 256 Slim-IPTV-Mac-6.0.0-macos.1-arm64.dmg`
-- **Linux** : `sha256sum SlimIPTV-6.0.1.apk`
+- **Linux** : `sha256sum SlimIPTV-6.0.2.apk`
 
 Les majuscules et minuscules ne comptent pas. Si les empreintes sont différentes, ne lance pas le fichier.
 
@@ -147,6 +147,9 @@ Dans l’appli : **Réglages › À propos › Signaler un problème**. Sinon, �
 
 ## Nouveautés récentes
 
+- **6.0.2 sur TV** (24 décembre 2026) : nouvel écran de chargement avec le nombre de chaînes, de films et de
+  séries ; catégories aux noms clairs, regroupées ; un film en plusieurs langues n’apparaît qu’une fois ;
+  l’accueil n’est plus vide au lancement ; Retour pendant une chaîne revient au menu.
 - **6.0.1** (8 décembre 2026) : « Signaler un problème » se tape normalement (sur PC et Mac, Effacer et
   certaines lettres pilotaient l’appli) ; sur la TV, le clavier s’ouvre sur plusieurs lignes.
 - **6.0.0 sur PC, Mac et TV** (8 décembre 2026) : même numéro de version partout. Playlist M3U plus
