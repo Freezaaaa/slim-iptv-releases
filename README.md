@@ -20,7 +20,7 @@ L’appli a changé de nom avec la 6.5.0 ; les fichiers gardent l’ancien, pour
 | **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.5.2 | [Slim-IPTV-Mac-6.5.2-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.5.2/Slim-IPTV-Mac-6.5.2-macos.1-arm64.dmg) |
 | **Mac Intel** | 6.0.0 | [Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.0/Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg) |
 | **iPhone et iPad**, appli Swift (iOS et iPadOS 26 ou plus) | 6.7.0 | [Slimvio-Swift-6.7.0.ipa](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-swift-v6.7.0/Slimvio-Swift-6.7.0.ipa) |
-| **iPhone et iPad**, première appli | 6.5.2 | [SlimIPTV-6.5.2.ipa](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-v6.5.2/SlimIPTV-6.5.2.ipa) |
+| **iPhone et iPad**, première appli | 6.7.0 | [SlimIPTV-6.7.0.ipa](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-v6.7.0/SlimIPTV-6.7.0.ipa) |
 
 Ce tableau est mis à jour à la main. En cas de doute, la version la plus récente de chaque
 appareil est celle qui porte le plus grand numéro dans [Releases](https://github.com/Freezaaaa/slim-iptv-releases/releases) :
