@@ -24,7 +24,7 @@ L’appli a changé de nom avec la 6.5.0 ; les fichiers gardent l’ancien, pour
 
 Ce tableau est mis à jour à la main. En cas de doute, la version la plus récente de chaque
 appareil est celle qui porte le plus grand numéro dans [Releases](https://github.com/Freezaaaa/slim-iptv-releases/releases) :
-`android-v…` pour la TV, `desktop-v…` pour Windows, `macos-v…` pour le Mac, `ios-swift-v…` et `ios-v…` pour l’iPhone et l’iPad.
+`android-v…` pour la TV, `desktop-v…` pour Windows, `macos-v…` pour le Mac, `ios-swift-v…` et `ios-v…` pour l’iPhone et l’iPad. Une page `essai-…` est une version de test.
 
 Pas sûr de ton Mac ? Menu  › **À propos de ce Mac** : « Puce Apple M… » = arm64, « Processeur Intel » = Intel.
 
@@ -99,8 +99,6 @@ Si une nouvelle version pose problème : **Réglages › Mise à jour › Reveni
 précédente** (avant la 6.5.0 : dans Réglages › À propos). Tes données sont gardées. Pour remettre la nouvelle version ensuite,
 utilise simplement « Rechercher une mise à jour ».
 
-Disponible sur la TV depuis la 4.9.11, sur le PC depuis la 5.0.6 et sur le Mac depuis la 5.0.5.
-
 ## Sécurité des mises à jour
 
 - Chaque version publie un petit fichier de description (`update.json`, ou `update-mac-arm64.json` /
@@ -172,19 +170,9 @@ Dans l’appli : **Réglages › Aide et mentions › Signaler un problème** (a
 - **6.5.2 sur TV et Mac à puce Apple** (25 décembre 2026) : se déconnecter remet l’appli comme après l’installation, sans rien
   de l’ancien compte ; les vidéos téléchargées reviennent avec lui. L’appli s’ouvre avec un compte Slimvio. Un message déjà lu
   ne revient plus, et se déconnecter d’un appareil ne coupe plus la synchro des autres.
-- **6.5.1 sur TV et Mac à puce Apple** (25 décembre 2026) : une photo de profil mise ou changée sur un autre appareil
-  apparaît tout de suite, et une lecture en cours ailleurs ne l’efface plus. Sur Mac, le petit trait de la grande affiche
-  se remplit jusqu’à la suivante.
 - **6.5.0 sur TV et Mac à puce Apple** (25 décembre 2026) : l’appli s’appelle maintenant **Slimvio**, rien à réinstaller, comptes,
   playlists et réglages sont gardés. Films, Séries, Animés et Accueil ont une grande affiche plein écran, avec six titres par
   jour, et un titre n’apparaît qu’une fois par page. Les réglages sont réorganisés, avec une colonne à gauche.
-- **6.0.5 sur TV et Mac à puce Apple** (24 décembre 2026) : messages de l’équipe Slim IPTV, affichés une fois à
-  l’ouverture et jamais pendant une vidéo. Au lancement, une réponse vide, coupée ou refusée du fournisseur
-  n’affiche plus « 0 film, 0 série » : la liste gardée reste à l’écran et l’appli redemande toute seule.
-  Sur TV, « Tout supprimer » efface aussi les fichiers téléchargés.
-- **6.0.2 sur TV et Mac à puce Apple** (24 décembre 2026) : nouvel écran de chargement avec le nombre de chaînes, de films et de
-  séries ; catégories aux noms clairs, regroupées ; un film en plusieurs langues n’apparaît qu’une fois ;
-  l’accueil n’est plus vide au lancement ; sur TV, Retour pendant une chaîne revient au menu.
 - **6.0.1** (8 décembre 2026) : « Signaler un problème » se tape normalement (sur PC et Mac, Effacer et
   certaines lettres pilotaient l’appli) ; sur la TV, le clavier s’ouvre sur plusieurs lignes.
 - **6.0.0 sur PC, Mac et TV** (8 décembre 2026) : même numéro de version partout. Playlist M3U plus
@@ -193,13 +181,5 @@ Dans l’appli : **Réglages › Aide et mentions › Signaler un problème** (a
   depuis l’appli (sur la TV, le téléphone peut servir de clavier) ; réglages épurés ; un épisode oublié
   avant celui qu’on vient de finir est marqué vu automatiquement ; sur l’Accueil, Retour remonte
   directement sur la grande affiche.
-- **PC 5.0.6, Mac 5.0.5, TV 4.9.14** (7 décembre 2026) : retour à la version précédente sur PC et Mac,
-  synchronisation instantanée entre appareils, bouton « Signaler un problème ».
-- **PC 5.0.5, Mac 5.0.4, TV 4.9.13** (7 décembre 2026) : l’écran ne se met plus en veille pendant
-  la lecture (PC, Mac), le curseur se cache avec les contrôles, synchronisation toutes les 15 secondes.
-- **TV 4.9.12** (2 décembre 2026) : interface plus fluide, choix de la résolution de l’interface
-  (1080p ou 720p), fiches plus rapides.
-- **TV 4.9.11** (1er décembre 2026) : nouveau clavier de recherche, ajout d’une playlist depuis le
-  téléphone avec un QR code, retour à la version précédente.
 
-Le détail de chaque version est dans sa page [Releases](https://github.com/Freezaaaa/slim-iptv-releases/releases).
+Seules la version actuelle et la précédente de chaque appareil restent dans [Releases](https://github.com/Freezaaaa/slim-iptv-releases/releases), avec leur détail.
