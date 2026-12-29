@@ -19,7 +19,7 @@ L’appli a changé de nom avec la 6.5.0 ; les fichiers gardent l’ancien, pour
 | **PC Windows** (portable, sans installation) | 6.0.1 | [Slim-IPTV-Portable-6.0.1-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.1/Slim-IPTV-Portable-6.0.1-desktop.1.exe) |
 | **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.7.0 | [Slim-IPTV-Mac-6.7.0-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.7.0/Slim-IPTV-Mac-6.7.0-macos.1-arm64.dmg) |
 | **Mac Intel** | 6.0.0 | [Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.0/Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg) |
-| **iPhone et iPad**, appli Swift (iOS et iPadOS 26 ou plus) | 6.7.0 | [Slimvio-Swift-6.7.0.ipa](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-swift-v6.7.0/Slimvio-Swift-6.7.0.ipa) |
+| **iPhone et iPad**, appli Swift (iOS et iPadOS 26 ou plus) | 6.7.1 | [Slimvio-Swift-6.7.1.ipa](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-swift-v6.7.1/Slimvio-Swift-6.7.1.ipa) |
 | **iPhone et iPad**, première appli | 6.7.0 | [SlimIPTV-6.7.0.ipa](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-v6.7.0/SlimIPTV-6.7.0.ipa) |
 
 Ce tableau est mis à jour à la main. En cas de doute, la version la plus récente de chaque
@@ -163,6 +163,8 @@ Dans l’appli : **Réglages › Aide et mentions › Signaler un problème** (a
 
 ## Nouveautés récentes
 
+- **6.7.1 de l’appli Swift, iPhone et iPad** (28 décembre 2026) : pendant un épisode, « Épisodes » ouvre les saisons et les
+  épisodes en grandes images par-dessus la vidéo ; l’onglet TV montre en entier l’image du programme en cours.
 - **6.7.0 sur TV, Mac à puce Apple, iPhone et iPad** (28 décembre 2026) : la recherche pardonne les fautes et propose les titres
   proches ; dans l’onglet TV, une grande carte montre l’émission en cours et ce qui passe ensuite ; une affiche ou une bannière
   qui manque est cherchée ailleurs et réessayée ; décodage vidéo « Automatique » ; réglages plus fluides ; un message important

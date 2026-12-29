@@ -9,6 +9,15 @@
    "localizedDescription": "Slimvio pour iPhone et iPad.",
    "versions": [
     {
+     "version": "6.7.1",
+     "date": "2026-12-29",
+     "localizedDescription": "Slimvio Swift pour iPhone et iPad, version 6.7.1.\n\n- Pendant un épisode, le bouton « Épisodes » ouvre les saisons et les épisodes en grandes images par-dessus la vidéo, qui continue, comme dans la première appli ; l'onglet TV montre en entier l'image du programme donnée par le guide.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
+     "downloadURL": "https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-swift-v6.7.1/Slimvio-Swift-6.7.1.ipa",
+     "size": 20909914,
+     "minOSVersion": "26.0",
+     "sha256": "750cc092840a1f45c12a51f58b06e88d310a8c1f8c2d2479e726cde72c0dbd3a"
+    },
+    {
      "version": "6.7.0",
      "date": "2026-12-28",
      "localizedDescription": "Slimvio Swift pour iPhone et iPad, version 6.7.0.\n\n- Recherche : elle pardonne les fautes de frappe et propose les titres qui se rapprochent.\n- Onglet TV : une nouvelle grande carte montre l'émission en cours avec son image, ou les couleurs de la chaîne quand il n'y en a pas, et ce qui passe ensuite.\n- Affiches et bannières : l'image floue arrive tout de suite, puis la vraie. Quand une image manque ou ne répond pas, l'appli en cherche une autre et réessaie toute seule.\n- Logos des chaînes : les initiales ne se voient plus derrière un logo transparent.\n- Réglages : des interrupteurs qui s'écrasent, des listes plus fluides.\n- Message du développeur : les nouveaux venus ne reçoivent plus les anciens messages, et un message important peut rester en haut de l'accueil.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
