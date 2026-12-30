@@ -9,6 +9,15 @@
    "localizedDescription": "Slimvio pour iPhone et iPad.",
    "versions": [
     {
+     "version": "6.8.2",
+     "date": "2026-12-30",
+     "localizedDescription": "VERSION D'ESSAI : à installer seulement pour tester.\n\nSlimvio Swift pour iPhone et iPad, version 6.8.2.\n\n- Chaînes TV : l'appli lit d'abord le flux continu, qui libère la place de l'abonnement dès qu'on change de chaîne.\n- Quand la place est encore prise, l'appli attend qu'elle se libère au lieu d'insister.\n- Alerte si l'abonnement est déjà utilisé sur un autre appareil ou dans une autre appli, avec le choix de lancer quand même.\n- Une vidéo qui ne démarre pas affiche ce que le serveur a vraiment répondu.\n- Un titre sans affiche montre plus vite l'image de la série principale, en flou.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
+     "downloadURL": "https://github.com/Freezaaaa/slim-iptv-releases/releases/download/essai-swift-v6.8.2/Slimvio-Swift-6.8.2-essai.ipa",
+     "size": 22814363,
+     "minOSVersion": "26.0",
+     "sha256": "0a0d6f652549b57a6916cd2122111a8c5b32fe973dcd84aaf68d056a9ffb8915"
+    },
+    {
      "version": "6.8.1",
      "date": "2026-12-30",
      "localizedDescription": "VERSION D'ESSAI : à installer seulement pour tester.\n\nSlimvio Swift pour iPhone et iPad, version 6.8.1.\n\n- Une chaîne ou un titre qui ne démarre pas ne charge plus sans fin : l'appli essaie toute seule d'autres façons de le lire, puis dit pourquoi si rien ne marche.\n- Lecteur vidéo VLC 4 plus récent.\n- « Audio et sous-titres » ouvre toujours sa liste, même quand il n'y a qu'un choix.\n- Pendant le chargement, le logo Play avec un anneau qui tourne.\n- Un titre dont l'affiche ne marche plus montre l'image de la série principale, en flou.\n- Messages de l'équipe : la durée se tape librement, de 1 à 90 jours.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
