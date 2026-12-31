@@ -9,6 +9,15 @@
    "localizedDescription": "Slimvio pour iPhone et iPad.",
    "versions": [
     {
+     "version": "6.8.4",
+     "date": "2026-12-31",
+     "localizedDescription": "VERSION D'ESSAI : à installer seulement pour tester.\n\nSlimvio Swift pour iPhone et iPad, version 6.8.4.\n\n- Chaînes : dès qu'une image apparaît, l'appli reste sur ce serveur et lui laisse le temps de partir, au lieu d'en chercher un autre.\n- Début d'une chaîne (comme Canal+) : quand la première image attend le son, l'anneau de chargement tourne jusqu'à ce que la vidéo parte.\n- Changement de chaîne : l'appli attend que la précédente soit bien fermée avant de demander la suivante, et fait moins de demandes au fournisseur.\n- Plusieurs playlists : on en regarde une à la fois et on passe de l'une à l'autre dans Moi, ligne « Playlist ». La première est celle par défaut, chaque profil garde la sienne, et « Toutes ensemble » les réunit.\n- Une vidéo qui n'a pas démarré ne change plus son temps restant.\n- Le message dit quand un serveur a répondu, et disparaît dès que l'image est là.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
+     "downloadURL": "https://github.com/Freezaaaa/slim-iptv-releases/releases/download/essai-swift-v6.8.4/Slimvio-Swift-6.8.4-essai.ipa",
+     "size": 22987753,
+     "minOSVersion": "26.0",
+     "sha256": "7572997ef2f3569d82cb3f516b78fa79fc13535a3f08f50b1ec7da6e147dd194"
+    },
+    {
      "version": "6.8.3",
      "date": "2026-12-30",
      "localizedDescription": "VERSION D'ESSAI : à installer seulement pour tester.\n\nSlimvio Swift pour iPhone et iPad, version 6.8.3.\n\n- Chaînes, films et séries : l'appli vérifie que le serveur du fournisseur répond avant de lancer. S'il est en panne, elle en cherche un autre, puis passe toute seule à une autre version de la même chaîne ou du même titre.\n- 30 secondes maximum d'attente. Après, l'appli dit pourquoi, avec « Réessayer » et « Autres versions ».\n- Si aucun serveur ne répond, laisse le message ouvert : l'appli continue de chercher pendant 3 minutes et lance la vidéo toute seule.\n- Qualité d'une chaîne : reste appuyé dessus, puis « Qualité ». Le choix est gardé.\n- Qualité d'un film ou d'une série : dans sa fiche, bouton « Version » (il apparaît quand il y a plusieurs versions). Le choix est gardé, et tu ne perds pas ta place.\n- Réglages pendant la vidéo : le même panneau que dans l'autre appli, avec Audio, Sous-titres, Format, Vitesse et Recommencer.\n- Un titre sans image (comme « Shingeki no Kyojin: Picture Drama ») montre l'image nette de la série principale.\n- Téléchargements et enregistrements : un serveur en panne n'est plus attendu, l'appli en demande un autre.\n- Une cause possible de fermeture brutale pendant un changement de chaîne est écartée.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
@@ -34,15 +43,6 @@
      "size": 22779483,
      "minOSVersion": "26.0",
      "sha256": "11b016d39876f47ed62566190c4f40e2d171239336049450149516af46612e44"
-    },
-    {
-     "version": "6.8.0",
-     "date": "2026-12-29",
-     "localizedDescription": "VERSION D'ESSAI, avec VLC 4 en préversion. Pour revenir en arrière : réinstaller la 6.7.1 par-dessus.\n\nSlimvio Swift pour iPhone et iPad, version 6.8.0.\n\n- La vidéo passe dans une petite fenêtre quand tu reviens à l'accueil de l'iPhone, comme dans les autres applis ; de retour dans l'appli, elle reprend sans écran noir.\n- Un épisode ou un titre sans image montre l'image de sa série en flou, au lieu d'une couleur unie.\n- Les images des programmes TV sont plus nettes et ne sont plus coupées.\n- La barre du bas s'ouvre du premier coup, même quand la page glisse encore.\n- La liste se recharge toutes les 12 heures au lieu de chaque ouverture (réglable dans Playlists).\n- Messages de l'équipe : leur durée se choisit à l'envoi, et ils se retirent avant la fin.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
-     "downloadURL": "https://github.com/Freezaaaa/slim-iptv-releases/releases/download/essai-swift-v6.8.0/Slimvio-Swift-6.8.0-essai.ipa",
-     "size": 21338625,
-     "minOSVersion": "26.0",
-     "sha256": "799af16a1f6d00f3bd44675128f9edccaa14fab103464f7b245cf4fc0d780574"
     },
     {
      "version": "6.7.1",
