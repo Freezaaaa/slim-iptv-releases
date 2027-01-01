@@ -9,6 +9,15 @@
    "localizedDescription": "Slimvio pour iPhone et iPad.",
    "versions": [
     {
+     "version": "6.9.0",
+     "date": "2027-01-01",
+     "localizedDescription": "Slimvio Swift pour iPhone et iPad, version 6.9.0.\n\n- Sous-titres : « Chercher en français » montre la liste des fichiers trouvés, le plus pris d'abord, et on choisit le sien. Avec un compte Slimvio connecté, plus besoin de clé quand le service est ouvert.\n- Sous-titres en avance ou en retard : une ligne « Décalage des sous-titres » les règle par 0,1 ou 0,5 seconde pendant la vidéo.\n- Ta clé OpenSubtitles est vérifiée dès que tu l'enregistres, avec la raison si elle est refusée.\n- Un film ou un épisode n'apparaît qu'une fois dans l'historique et « En cours », même si tu changes de version.\n- Un serveur lent a 4 secondes pour répondre, au lieu de 2.\n- « Regarder », « Genres » et « Thèmes » sont en verre, et l'anneau de chargement est plus petit sur iPhone.\n- Plus de 130 textes manquants sont traduits en anglais.\n- Administrateur : l'adresse de contact se change dans l'appli.\n\nAussi nouveau depuis la 6.7.1 :\n\n- Si un serveur du fournisseur ne répond pas, l'appli en cherche un autre, puis une autre version. 30 secondes au plus, avec un message clair.\n- Qualité d'une chaîne : reste appuyé dessus. Pour un film ou une série, c'est le bouton « Version » de la fiche.\n- Plusieurs playlists : on en regarde une à la fois et on passe de l'une à l'autre dans Moi.\n- Petite fenêtre quand on quitte l'appli pendant une vidéo, et retour sans écran noir.\n- Panneau de réglages pendant la vidéo, et alerte si l'abonnement est déjà utilisé ailleurs.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
+     "downloadURL": "https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-swift-v6.9.0/Slimvio-Swift-6.9.0.ipa",
+     "size": 23024167,
+     "minOSVersion": "26.0",
+     "sha256": "e6059d7828712a48aa5e51cb9ad28037116cd5e18025e8b79aad8ec5e17887fe"
+    },
+    {
      "version": "6.8.4",
      "date": "2026-12-31",
      "localizedDescription": "VERSION D'ESSAI : à installer seulement pour tester.\n\nSlimvio Swift pour iPhone et iPad, version 6.8.4.\n\n- Chaînes : dès qu'une image apparaît, l'appli reste sur ce serveur et lui laisse le temps de partir, au lieu d'en chercher un autre.\n- Début d'une chaîne (comme Canal+) : quand la première image attend le son, l'anneau de chargement tourne jusqu'à ce que la vidéo parte.\n- Changement de chaîne : l'appli attend que la précédente soit bien fermée avant de demander la suivante, et fait moins de demandes au fournisseur.\n- Plusieurs playlists : on en regarde une à la fois et on passe de l'une à l'autre dans Moi, ligne « Playlist ». La première est celle par défaut, chaque profil garde la sienne, et « Toutes ensemble » les réunit.\n- Une vidéo qui n'a pas démarré ne change plus son temps restant.\n- Le message dit quand un serveur a répondu, et disparaît dès que l'image est là.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
@@ -34,15 +43,6 @@
      "size": 22814363,
      "minOSVersion": "26.0",
      "sha256": "0a0d6f652549b57a6916cd2122111a8c5b32fe973dcd84aaf68d056a9ffb8915"
-    },
-    {
-     "version": "6.8.1",
-     "date": "2026-12-30",
-     "localizedDescription": "VERSION D'ESSAI : à installer seulement pour tester.\n\nSlimvio Swift pour iPhone et iPad, version 6.8.1.\n\n- Une chaîne ou un titre qui ne démarre pas ne charge plus sans fin : l'appli essaie toute seule d'autres façons de le lire, puis dit pourquoi si rien ne marche.\n- Lecteur vidéo VLC 4 plus récent.\n- « Audio et sous-titres » ouvre toujours sa liste, même quand il n'y a qu'un choix.\n- Pendant le chargement, le logo Play avec un anneau qui tourne.\n- Un titre dont l'affiche ne marche plus montre l'image de la série principale, en flou.\n- Messages de l'équipe : la durée se tape librement, de 1 à 90 jours.\n\nCe fichier .ipa s'installe avec siboot, par-dessus l'appli déjà en place : ne supprime pas l'ancienne avant.",
-     "downloadURL": "https://github.com/Freezaaaa/slim-iptv-releases/releases/download/essai-swift-v6.8.1/Slimvio-Swift-6.8.1-essai.ipa",
-     "size": 22779483,
-     "minOSVersion": "26.0",
-     "sha256": "11b016d39876f47ed62566190c4f40e2d171239336049450149516af46612e44"
     },
     {
      "version": "6.7.1",
