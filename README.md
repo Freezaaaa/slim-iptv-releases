@@ -17,7 +17,7 @@ L’appli a changé de nom avec la 6.5.0 ; les fichiers gardent l’ancien, pour
 | **TV Android / boîtier / téléphone Android** | 6.9.0 | [SlimIPTV-6.9.0.apk](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/android-v6.9.0/SlimIPTV-6.9.0.apk) |
 | **PC Windows** (installé, conseillé) | 6.0.1 | [Slim-IPTV-Setup-6.0.1-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.1/Slim-IPTV-Setup-6.0.1-desktop.1.exe) |
 | **PC Windows** (portable, sans installation) | 6.0.1 | [Slim-IPTV-Portable-6.0.1-desktop.1.exe](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/desktop-v6.0.1/Slim-IPTV-Portable-6.0.1-desktop.1.exe) |
-| **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.7.0 | [Slim-IPTV-Mac-6.7.0-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.7.0/Slim-IPTV-Mac-6.7.0-macos.1-arm64.dmg) |
+| **Mac avec puce Apple** (M1, M2, M3, M4…) | 6.9.0 | [Slim-IPTV-Mac-6.9.0-macos.1-arm64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.9.0/Slim-IPTV-Mac-6.9.0-macos.1-arm64.dmg) |
 | **Mac Intel** | 6.0.0 | [Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/macos-v6.0.0/Slim-IPTV-Mac-6.0.0-macos.1-x64.dmg) |
 | **iPhone et iPad**, appli Swift (iOS et iPadOS 26 ou plus) | 6.9.0 | [Slimvio-Swift-6.9.0.ipa](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-swift-v6.9.0/Slimvio-Swift-6.9.0.ipa) |
 | **iPhone et iPad**, première appli | 6.9.0 | [SlimIPTV-6.9.0.ipa](https://github.com/Freezaaaa/slim-iptv-releases/releases/download/ios-v6.9.0/SlimIPTV-6.9.0.ipa) |
@@ -116,7 +116,7 @@ Chaque version contient `SHA256SUMS.txt`, la liste des empreintes de ses fichier
 Calcule l’empreinte du fichier téléchargé et compare-la à la ligne correspondante :
 
 - **Windows** (PowerShell) : `Get-FileHash .\Slim-IPTV-Setup-6.0.1-desktop.1.exe -Algorithm SHA256`
-- **Mac** (Terminal) : `shasum -a 256 Slim-IPTV-Mac-6.7.0-macos.1-arm64.dmg`
+- **Mac** (Terminal) : `shasum -a 256 Slim-IPTV-Mac-6.9.0-macos.1-arm64.dmg`
 - **Linux** : `sha256sum SlimIPTV-6.9.0.apk`
 
 Les majuscules et minuscules ne comptent pas. Si les empreintes sont différentes, ne lance pas le fichier.
@@ -161,7 +161,7 @@ Dans l’appli : **Réglages › Aide et mentions › Signaler un problème** (a
 
 ## Nouveautés récentes
 
-- **6.9.0 sur TV, iPhone et iPad** (31 décembre 2026) : si un serveur du fournisseur ne répond pas, l’appli en cherche un
+- **6.9.0 sur TV, Mac à puce Apple, iPhone et iPad** (31 décembre 2026) : si un serveur du fournisseur ne répond pas, l’appli en cherche un
   autre, 30 secondes au plus, avec un message clair ; choix de la qualité ; une playlist à la fois, ou « Toutes ensemble » ;
   sous-titres au choix, à avancer ou retarder ; alerte si l’abonnement est déjà utilisé ; retour dans une vidéo au même
   endroit ; boutons en verre, bouton « Thèmes » dans l’onglet TV ; tous les textes existent en anglais.
